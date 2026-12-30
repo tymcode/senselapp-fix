@@ -1,2 +1,5 @@
 .DS_Store
 *.pkg
+/app/.build/
+/app/build/
+/app/.swiftpm/
